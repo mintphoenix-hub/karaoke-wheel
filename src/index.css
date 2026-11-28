@@ -80,32 +80,32 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  /* Soft warm plum night background */
-  --background: 270 30% 12%;
+  /* Deep pine night background */
+  --background: 160 35% 10%;
   --foreground: 30 25% 96%;
 
-  --border: 270 20% 26%;
-  --input: 270 20% 28%;
-  --ring: 345 70% 78%;
+  --border: 160 20% 22%;
+  --input: 160 20% 24%;
+  --ring: 355 70% 72%;
 
-  /* Soft Rose */
-  --primary: 345 75% 76%;
-  --primary-foreground: 270 40% 15%;
+  /* Cranberry */
+  --primary: 355 70% 68%;
+  --primary-foreground: 160 40% 10%;
 
-  /* Lavender */
-  --accent: 265 60% 80%;
-  --accent-foreground: 270 40% 15%;
+  /* Pine */
+  --accent: 150 45% 52%;
+  --accent-foreground: 160 40% 10%;
 
   /* Softer UI elements */
-  --secondary: 270 25% 22%;
+  --secondary: 160 25% 18%;
   --secondary-foreground: 30 25% 96%;
 
-  --muted: 270 20% 22%;
-  --muted-foreground: 270 15% 72%;
+  --muted: 160 20% 18%;
+  --muted-foreground: 150 12% 72%;
 
-  --card: 270 30% 16%;
+  --card: 160 30% 14%;
   --card-foreground: 30 25% 96%;
-  --card-border: 270 20% 28%;
+  --card-border: 160 20% 24%;
 
   --popover: 270 30% 16%;
   --popover-foreground: 30 25% 96%;

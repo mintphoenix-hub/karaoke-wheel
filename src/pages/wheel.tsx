@@ -1,6 +1,6 @@
 import * as React from "react";
 import { useState, useRef, useEffect, useMemo } from "react";
-import { DEFAULT_THEMES, BASIC_THEMES } from "@/data/wheels";
+import { DEFAULT_THEMES, HOLIDAY_THEMES, CLASSIC_THEMES, BASIC_THEMES } from "@/data/wheels";
 import { SpinWheel } from "@/components/wheel/SpinWheel";
 import { ResultBanner } from "@/components/wheel/ResultBanner";
 import { HistoryStrip } from "@/components/wheel/HistoryStrip";
@@ -203,15 +203,8 @@ export default function WheelPage() {
     setShowConfetti(false);
   };
 
-  const handleResetThemes = () => {
-    setAllThemes(DEFAULT_THEMES);
-    setHistory([]);
-    setResult(null);
-    setShowConfetti(false);
-  };
-
-  const handleLoadBasicWheel = () => {
-    setAllThemes(BASIC_THEMES);
+  const loadWheel = (themes: string[]) => {
+    setAllThemes(themes);
     setHistory([]);
     setResult(null);
     setShowConfetti(false);
@@ -356,20 +349,20 @@ export default function WheelPage() {
                 ))}
               </div>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mt-2">
-                <button
-                  type="button"
-                  onClick={handleResetThemes}
-                  className="text-xs uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
-                >
-                  <RotateCcw className="w-3 h-3" /> Restore default themes
-                </button>
-                <button
-                  type="button"
-                  onClick={handleLoadBasicWheel}
-                  className="text-xs uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
-                >
-                  <RotateCcw className="w-3 h-3" /> Load basic wheel
-                </button>
+                {([
+                  ["Load holiday wheel", HOLIDAY_THEMES],
+                  ["Load classic wheel", CLASSIC_THEMES],
+                  ["Load basic wheel", BASIC_THEMES],
+                ] as const).map(([label, themes]) => (
+                  <button
+                    key={label}
+                    type="button"
+                    onClick={() => loadWheel([...themes])}
+                    className="text-xs uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
+                  >
+                    <RotateCcw className="w-3 h-3" /> {label}
+                  </button>
+                ))}
               </div>
             </div>
           )}

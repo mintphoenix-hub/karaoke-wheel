@@ -58,7 +58,7 @@ export function SpinWheel({ items, usedItems, spinning, rotation, onSpin }: Spin
         className="absolute -inset-8 rounded-full pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle, rgba(255,179,198,0.25) 0%, rgba(195,177,225,0.15) 40%, transparent 70%)",
+            "radial-gradient(circle, rgba(224,79,95,0.25) 0%, rgba(47,158,106,0.15) 40%, transparent 70%)",
           filter: "blur(20px)",
         }}
       />
@@ -123,7 +123,7 @@ export function SpinWheel({ items, usedItems, spinning, rotation, onSpin }: Spin
         aria-label="Spin the wheel"
         style={{
           boxShadow:
-            "0 20px 50px rgba(0,0,0,0.45), inset 0 0 0 6px #2a1c3a, inset 0 0 0 12px #F5C76E, inset 0 0 0 16px #2a1c3a",
+            "0 20px 50px rgba(0,0,0,0.45), inset 0 0 0 6px #14352a, inset 0 0 0 12px #F5C76E, inset 0 0 0 16px #14352a",
         }}
       >
         <div
@@ -291,7 +291,7 @@ export function SpinWheel({ items, usedItems, spinning, rotation, onSpin }: Spin
             className="w-14 h-14 md:w-20 md:h-20 rounded-full flex items-center justify-center"
             style={{
               background:
-                "radial-gradient(circle at 35% 30%, hsl(345 75% 86%) 0%, hsl(345 75% 70%) 60%, hsl(345 70% 55%) 100%)",
+                "radial-gradient(circle at 35% 30%, hsl(355 75% 80%) 0%, hsl(355 70% 58%) 60%, hsl(355 70% 42%) 100%)",
               boxShadow: "inset 0 -2px 6px rgba(0,0,0,0.3), inset 0 2px 4px rgba(255,255,255,0.4)",
             }}
           >

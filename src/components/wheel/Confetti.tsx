@@ -7,7 +7,7 @@ export function Confetti({ active }: { active: boolean }) {
 
   useEffect(() => {
     if (!active) return;
-    const colors = ["#FFB3C6", "#C3B1E1", "#A8E6CF", "#FFD3B6", "#FFE9A8", "#B5DEFF"];
+    const colors = ["#E04F5F", "#2F9E6A", "#F7D98B", "#FFFFFF", "#C9E4F5", "#F4A7A9"];
     const newPieces = Array.from({ length: 100 }).map((_, i) => ({
       id: i,
       x: Math.random() * 100,
